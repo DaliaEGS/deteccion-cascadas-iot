@@ -1,0 +1,31 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos
+data/raw/*
+data/processed/*
+
+# Resultados temporales
+resultados/imagenes/*
+resultados/tablas/*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
